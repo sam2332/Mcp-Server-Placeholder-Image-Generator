@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "0.6.0",
-    "canvas": "^2.11.2"
+    "canvas": "^3.2.1"
   },
   "devDependencies": {
     "@types/node": "^20.17.10",
